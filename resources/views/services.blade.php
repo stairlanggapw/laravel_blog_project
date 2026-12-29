@@ -6,7 +6,11 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>{{ $title }}</title>
 </head>
-<body>
+<body class="h-full">
     <x-navbar></x-navbar>
+
+    <div class="h-dvh content-center"></div>
+
+    <x-footer></x-footer>
 </body>
 </html>

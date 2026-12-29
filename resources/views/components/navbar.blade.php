@@ -13,7 +13,7 @@
 
     <nav class="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-b-2 border-gray-300">
         <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-            <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <a href="{{ url('/') }}" class="flex items-center space-x-3 rtl:space-x-reverse">
                 <img src="{{ asset('images/logo.png') }}" class="h-7" alt="Flowbite Logo" />
             </a>
             <button data-collapse-toggle="navbar-multi-level-dropdown" type="button"
